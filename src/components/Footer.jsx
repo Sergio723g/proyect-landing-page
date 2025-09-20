@@ -1,9 +1,10 @@
 export function Footer(props) {
   return (
-    <>
-      <h1>{props.texto}</h1>
-      <h1>{props.numero}</h1>
-      <h1>{datos}</h1>
-    </>
+    <div className="container mt-1">
+      <div className="card ">
+        <div className="card-footer text-body-secondary d-flex justify-content-center">Copyright © Your Website 2018</div>
+      </div>
+    </div>
   )
 }
+
