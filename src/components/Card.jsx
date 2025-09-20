@@ -1,6 +1,6 @@
 export function Card({src, title, href, stylee}) {
   return (
-      <div className="card col-3 p-2" style={stylee}>
+      <div className="card col-lg-3 p-2 m-1" style={stylee}>
 
         <img src={src} className="card-img-top"/>
 
